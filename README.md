@@ -1,5 +1,5 @@
-Hi 👋, I'm Hussain Rasool
-🚀 BSAI Student | AI Enthusiast | Future ML Engineer
+<h1 align="center">Hi 👋, I'm Hussain Rasool</h1>
+<h3 align="center">🚀 BSCS Student | AI Enthusiast | Future ML Engineer</h3>
 
 ---
 
@@ -10,6 +10,7 @@ Hi 👋, I'm Hussain Rasool
 - 💡 Focused on solving real-world problems using AI
 - 📍 Pakistan
 
+---
 
 ## 🔭 Currently Working On
 - 🤖 **Farm Hand** – AI-powered robotic arm for smart agriculture
@@ -17,6 +18,7 @@ Hi 👋, I'm Hussain Rasool
 - 🔎 Retrieval-Augmented Generation (RAG) system for organizations
 - 📈 Improving ML & Deep Learning skills
 
+---
 
 ## 🛠️ Technical Skills
 
@@ -40,6 +42,7 @@ Hi 👋, I'm Hussain Rasool
 ### 🗄️ Database
 - MySQL
 
+---
 
 ## 📌 Featured Projects
 
@@ -52,7 +55,15 @@ A web-based LMS designed to manage students, courses, and learning materials eff
 ### 🔎 RAG System for Organizations
 AI system that retrieves relevant data and generates context-aware responses.
 
+---
 
+## 📊 GitHub Stats
+
+![Hussain's GitHub stats](https://github-readme-stats.vercel.app/api?username=Hussain-Rasool&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hussain-Rasool&layout=compact&theme=tokyonight)
+
+---
 
 ## 🌱 Currently Learning
 - Advanced Machine Learning
@@ -60,13 +71,18 @@ AI system that retrieves relevant data and generates context-aware responses.
 - Prompt Engineering
 - AI System Design
 
+---
 
 ## 🎯 Career Goal
 To become a professional AI/ML Engineer and build intelligent systems that create real-world impact.
 
+---
 
 ## 📫 Connect With Me
-📧 Email: your-email@example.com
+- 📧 Email: your-email@example.com
+- 💼 LinkedIn: (Add your LinkedIn link)
+- 🌐 Portfolio: (Add your portfolio link)
 
+---
 
 ⭐ *“Building intelligent systems today for a smarter tomorrow.”*
