@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Hussain Rasool</h1>
-<h3 align="center">🚀 BSAI Student | AI Enthusiast | ML Engineer</h3>
+<h3 align="center">🚀 BSAI Student | Junior AI Developer | AI Enthusiast | ML Engineer</h3>
 
 ---
 
@@ -55,13 +55,6 @@ A web-based LMS designed to manage students, courses, and learning materials eff
 ### 🔎 RAG System for Organizations
 AI system that retrieves relevant data and generates context-aware responses.
 
----
-
-## 📊 GitHub Stats
-
-![Hussain's GitHub stats](https://github-readme-stats.vercel.app/api?username=Hussain-Rasool&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hussain-Rasool&layout=compact&theme=tokyonight)
 
 ---
 
