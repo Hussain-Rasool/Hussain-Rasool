@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Hussain Rasool</h1>
-<h3 align="center">🚀 BSCS Student | AI Enthusiast | Future ML Engineer</h3>
+<h3 align="center">🚀 BSAI Student | AI Enthusiast | ML Engineer</h3>
 
 ---
 
@@ -79,9 +79,7 @@ To become a professional AI/ML Engineer and build intelligent systems that creat
 ---
 
 ## 📫 Connect With Me
-- 📧 Email: your-email@example.com
-- 💼 LinkedIn: (Add your LinkedIn link)
-- 🌐 Portfolio: (Add your portfolio link)
+- 📧 Email: hussainrasool789@gmail.com
 
 ---
 
